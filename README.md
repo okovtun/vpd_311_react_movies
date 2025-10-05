@@ -1,3 +1,9 @@
+TODO:
+1. Добавить строку поиска;
+2. На странице должно оторажаться не более 12 фильмов, а если результаты поиска превышают 12,
+   то появются долнительные страницы (Pagination);
+3. Залить проект на GitHub Pages;
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
